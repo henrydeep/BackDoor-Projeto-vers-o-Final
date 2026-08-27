@@ -1,0 +1,29 @@
+# Arquivos compilados
+*.exe
+*.out
+*.class
+*.o
+*.obj
+*.dll
+*.so
+*.dylib
+
+# Pastas de compilação
+build/
+bin/
+dist/
+target/
+out/
+
+# Arquivos de IDE
+.idea/
+.vscode/
+*.iml
+.DS_Store
+
+# Arquivos temporários
+*.tmp
+*.log
+*.swp
+*~
+Thumbs.db
