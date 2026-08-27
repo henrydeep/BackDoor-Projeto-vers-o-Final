@@ -5,7 +5,7 @@
 \## Alunos
 
 Henry Vieira Rabêlo - 202410765
-João Pedro de Oliveira Trench Gomes - 202620437
+João Pedro de Oliveira Assunção Trench Gomes - 202620437
 
 
 
